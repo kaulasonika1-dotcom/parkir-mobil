@@ -4,7 +4,7 @@
 @section('isi')
 <div class="msg ok" role="status">Pembayaran selesai. Slot {{ $p->slot }} kini kosong kembali.</div>
 <article class="struk">
-    <h3>Aurelia Valet</h3>
+    <h3>Kaula Auto</h3>
     <p class="sub">STRUK PARKIR #{{ str_pad($p->id, 5, '0', STR_PAD_LEFT) }}</p>
     <div class="ln"><span>Nomor polisi</span><b>{{ $p->plat }}</b></div>
     <div class="ln"><span>Pemilik</span><span>{{ $p->pemilik }}</span></div>

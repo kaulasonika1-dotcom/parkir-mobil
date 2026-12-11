@@ -3,7 +3,7 @@
 <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>@yield('judul') · Aurelia Valet</title>
+    <title>@yield('judul') · Kaula auto </title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
@@ -11,7 +11,7 @@
 </head>
 <body>
 <header class="top">
-    <a href="{{ route('dashboard') }}" class="brand">Aurelia Valet<small>Pengelolaan Parkir Mobil</small></a>
+    <a href="{{ route('dashboard') }}" class="brand">Kaula Auto <small>Pengelolaan Parkir Mobil di bengkel kami</small></a>
     <nav>
         <a href="{{ route('dashboard') }}" class="{{ request()->routeIs('dashboard') ? 'on' : '' }}">Ringkasan</a>
         <a href="{{ route('masuk') }}" class="{{ request()->routeIs('masuk') ? 'on' : '' }}">Kendaraan masuk</a>
@@ -27,6 +27,6 @@
     @yield('isi')
 </main>
 
-<footer>Aurelia Valet · Ujian Akhir Semester Pemrograman Web 2 · UIN STS Jambi</footer>
+<footer>Kaula Auto · Ujian Akhir Semester Pemrograman Web 2 · UIN STS Jambi</footer>
 </body>
 </html>
